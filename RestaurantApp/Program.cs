@@ -67,27 +67,27 @@ namespace RestaurantApp
 
 
         //Rung
-        void ShowSummary()
+        public static void ShowSummary(List<Restaurant> restaurants)
         {
             if (restaurants.Count == 0)
             {
                 Console.WriteLine("ยังไม่มีข้อมูลร้านอาหาร");
                 return;
             }
+
             var highest = restaurants.OrderByDescending(r => r.Rate).First();
             var lowest = restaurants.OrderBy(r => r.Rate).First();
 
-            Console.WriteLine("ร้านคะแนนสูงสุดๅ: " + highest.Name);
+            Console.WriteLine("ร้านคะแนนสูงสุด: " + highest.Name);
             Console.WriteLine("คะแนน: " + highest.Rate);
 
-            Console.WriteLine("ร้านคะแนนตํ่าสุด: " + lowest.Name);
+            Console.WriteLine("ร้านคะแนนต่ำสุด: " + lowest.Name);
             Console.WriteLine("คะแนน: " + lowest.Rate);
-
         }
-        
-        
+
+
         //Gif
-          public static void ShowGoodRating(List<Restaurant> restaurant)
+        public static void ShowGoodRating(List<Restaurant> restaurant)
           {
               Console.WriteLine("ร้านที่มีคะแนนตั้งแต่ 4.5 ขึ้นไป");
               
