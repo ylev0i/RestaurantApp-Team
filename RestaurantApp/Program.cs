@@ -66,7 +66,7 @@ namespace RestaurantApp
         }
 
 
-        //Rung
+        //Rung 
         public static void ShowSummary(List<Restaurant> restaurants)
         {
             if (restaurants.Count == 0)
